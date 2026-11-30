@@ -116,7 +116,7 @@ libsemanage-common             3.9-1build1                            deb
 libsemanage2                   3.9-1build1                            deb          
 libsepol2                      3.9-2                                  deb          
 libsmartcols1                  2.41.3-3ubuntu2.2                      deb          
-libsqlite3-0                   3.46.1-9ubuntu0.3                      deb          
+libsqlite3-0                   3.46.1-9ubuntu0.4                      deb          
 libss2                         1.47.2-3ubuntu4                        deb          
 libssh2-1t64                   1.11.1-1ubuntu0.26.04.4                deb          
 libssl3t64                     3.5.5-1ubuntu3.7                       deb          
@@ -156,7 +156,7 @@ systemd-hwe-hwdb               259.5.3ubuntu                          deb
 systemd-standalone-sysusers    259.9-0ubuntu0.1                       deb          
 sysvinit-utils                 3.15-5ubuntu1                          deb          
 tar                            1.35+dfsg-4ubuntu0.4                   deb          
-tzdata                         2026e-0ubuntu0.26.04.1                 deb          
+tzdata                         2026f-0ubuntu0.26.04.1                 deb          
 ubuntu-keyring                 2023.11.28.1build1                     deb          
 udev                           259.9-0ubuntu0.1                       deb          
 util-linux                     2.41.3-3ubuntu2.2                      deb          
